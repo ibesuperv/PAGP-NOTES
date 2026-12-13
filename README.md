@@ -41,3 +41,27 @@ Comprehensive lecture notes and exam question bank solutions for **Parallel Arch
 8. **[08. Matrix Multiplication CPU to GPU & DAXPY Solutions](./UNIT-3/08_unit3_matrix_multiplication_cpu_to_gpu_and_daxpy_solutions.md)** (Shared memory scope, CPU host vs. GPU device matrix multiplication)
 9. **[09. SIMD Multimedia, CPU vs. GPU & Matrix Solutions](./UNIT-3/09_unit3_simd_multimedia_cpu_vs_gpu_and_matrix_solutions.md)** (CPU vs. GPU architectural differences, SIMD extensions MMX/SSE/AVX)
 10. **[10. GPU Memory, Warp Divergence & Architectural Trade-offs](./UNIT-3/10_unit3_gpu_memory_warp_divergence_and_architectural_tradeoffs.md)** (Shared, constant, texture memory, warp divergence mitigation, Vector vs. SIMD vs. GPU trade-offs)
+
+---
+
+### 📁 [UNIT-4: Parallel Algorithm Design & Message-Passing Programming (MPI)](./UNIT-4)
+1. **[01. Principles of Parallel Algorithm Design (Preliminaries)](./UNIT-4/01_parallel_algorithm_design_preliminaries.md)** (Decomposition, DAGs, Granularity, Critical Path, Task-Interaction Graphs, Mapping)
+2. **[02. Decomposition Techniques](./UNIT-4/02_decomposition_techniques.md)** (Recursive, Data, Exploratory, Speculative, Hybrid, Owner-Computes Rule)
+3. **[03. Characteristics of Tasks and Inter-Task Interactions](./UNIT-4/03_characteristics_of_tasks_and_interactions.md)**
+4. **[04. Mapping Techniques for Load Balancing](./UNIT-4/04_mapping_techniques_for_load_balancing.md)** (Static: Block, Block-Cyclic, Randomized, Graph Partitioning; Dynamic: Centralized & Distributed)
+5. **[05. Methods for Containing Interaction Overheads](./UNIT-4/05_containing_interaction_overheads.md)** (Locality, Contention, Overlapping, Replication, Collectives)
+6. **[06. Parallel Algorithm Models](./UNIT-4/06_parallel_algorithm_models.md)** (Data-Parallel, Task Graph, Work Pool, Master-Slave, Pipeline, Hybrid)
+7. **[07. Message-Passing Principles & Send/Receive Protocols](./UNIT-4/07_message_passing_principles_and_protocols.md)** (Blocking/Non-Blocking, Buffered/Non-Buffered, Deadlocks)
+8. **[08. MPI Basics & Point-to-Point Communication](./UNIT-4/08_mpi_basics_and_point_to_point.md)** (`MPI_Init`, `MPI_Send`, `MPI_Recv`, `MPI_Sendrecv`, Datatypes, Deadlock Avoidance)
+9. **[09. MPI Virtual Topologies & Non-Blocking Communication](./UNIT-4/09_mpi_topologies_and_nonblocking_communication.md)** (`MPI_Cart_*`, Cannon's Algorithm, `MPI_Isend`/`MPI_Irecv`)
+10. **[10. MPI Collective Communication & Process Groups](./UNIT-4/10_mpi_collective_communication_and_groups.md)** (`MPI_Bcast`, `MPI_Reduce`, `MPI_Scan`, `MPI_Gather`, `MPI_Scatter`, `MPI_Alltoall`, `MPI_Comm_split`)
+11. **[PAPER: Unit 4 Exam Question Bank & Model Solutions](./UNIT-4/PAPER/01_unit4_exam_question_bank_solutions.md)** (34 fully-solved university exam questions, including graph numericals & MPI C programs)
+
+---
+
+### 📁 [UNIT-5: OpenACC & Applied GPU Programming](./UNIT-5)
+1. **[01. OpenACC in a Nutshell](./UNIT-5/01_openacc_in_a_nutshell.md)** (Syntax, Compute Constructs, Data Environment, Array Shaping)
+2. **[02. OpenACC Loop-Level Parallelism](./UNIT-5/02_openacc_loop_level_parallelism.md)** (`kernels` vs. `parallel`, `gang`/`worker`/`vector`, `collapse`, `independent`, `seq`, `reduction`)
+3. **[03. Programming Tools for OpenACC](./UNIT-5/03_programming_tools_for_openacc.md)** (Architecture mapping, Profiling, Compiler flags for PGI/GCC/Cray)
+4. **[04. Applied GPU Programming: PyTorch, TensorFlow & Python Numba](./UNIT-5/04_applied_gpu_programming_pytorch_tensorflow_numba.md)** (Case studies, CUDA JIT kernels, Best practices)
+5. **[PAPER: Unit 5 Exam Question Bank & Model Solutions](./UNIT-5/PAPER/01_unit5_exam_question_bank_solutions.md)** (15 fully-solved OpenACC exam questions)

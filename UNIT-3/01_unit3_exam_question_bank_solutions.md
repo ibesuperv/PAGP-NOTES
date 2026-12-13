@@ -219,7 +219,19 @@ void daxpy_strip_mined(int n, double a, double *X, double *Y) {
   * **Total:** $12 + 64 + 64 = 140$ elements.
 
 ---
+klk
 
+
+
+
+
+
+
+
+
+
+
+u
 ## Question 4.b [06 Marks]
 > **Why do most vector processors use memory banks?**  
 > **Cray T90 has 32 processors, each capable of generating 4 loads and 2 stores per clock cycle. The processor clock cycle is 2.167 ns, while the cycle time of the SRAMs used in the memory system is 15 ns. Calculate the minimum number of memory banks required to allow all processors to run at full memory bandwidth.**
